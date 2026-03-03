@@ -1,4 +1,4 @@
-FROM microsoft/dotnet
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
 LABEL MAINTAINER "Appsecco"
 
 ENV ASPNETCORE_URLS=http://0.0.0.0:5000
